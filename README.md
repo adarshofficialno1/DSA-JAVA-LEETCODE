@@ -165,4 +165,12 @@ This repo contains DSA Solutions in Java.
 |  |
 | ------- |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
