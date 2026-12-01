@@ -20,6 +20,7 @@ This repo contains DSA Solutions in Java.
 ## Binary Search
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/1201-ugly-number-iii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -55,6 +56,7 @@ This repo contains DSA Solutions in Java.
 | [0007-reverse-integer](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/0009-palindrome-number) |
 | [0836-rectangle-overlap](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/0836-rectangle-overlap) |
+| [1201-ugly-number-iii](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/1201-ugly-number-iii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -102,6 +104,7 @@ This repo contains DSA Solutions in Java.
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/1201-ugly-number-iii) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 ## Prefix Sum
 |  |
@@ -173,4 +176,24 @@ This repo contains DSA Solutions in Java.
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/2076-process-restricted-friend-requests) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
