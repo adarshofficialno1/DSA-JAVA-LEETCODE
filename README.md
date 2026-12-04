@@ -73,6 +73,7 @@ This repo contains DSA Solutions in Java.
 |  |
 | ------- |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3884-first-matching-character-from-both-ends](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
@@ -94,6 +95,7 @@ This repo contains DSA Solutions in Java.
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3110-score-of-a-string](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/3110-score-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/3498-reverse-degree-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 | [3931-check-adjacent-digit-differences](https://github.com/adarshofficialno1/DSA-JAVA-LEETCODE/tree/master/3931-check-adjacent-digit-differences) |
 ## Greedy
 |  |
